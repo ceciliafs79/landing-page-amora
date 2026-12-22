@@ -16,7 +16,7 @@ header {
 }
 
 .topo{
-  background-color:#E8D5C4 ;
+  background-color:#F3DCD2 ;
   padding: 40px 30px;
   width: 1500px;
   display: block;
@@ -55,7 +55,7 @@ header {
   margin-bottom: -100px;
   margin-left: 600px;
   position: absolute;
-  background-color: #E8D5C4;
+  background-color: #F3DCD2;
   box-shadow: 0 0 10px white;
 }
 
@@ -75,7 +75,7 @@ header {
   position: relative;
   margin-top: -40px;
   border-radius:40px;
-  color: #E8D5C4;
+  color: #EAD3C6;
 }
 
 .text{
@@ -125,6 +125,7 @@ header {
 }
 .t1{
   margin-left: 15px;
+  text-align: center;
 }
 .ca1{
   margin-left:85px;
